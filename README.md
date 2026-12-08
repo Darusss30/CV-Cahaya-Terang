@@ -14,4 +14,3 @@ Untuk pembaruan, unggah file baru ke branch `main`; workflow deploy akan berjala
 ## Sebelum dibagikan ke pelanggan
 
 Isi nomor WhatsApp dan email perusahaan di `script.js` pada objek `KONTAK`. Alamat dan jam operasional dapat disesuaikan di `index.html` dan `script.js`.
-
