@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- File ini dibuat otomatis oleh tools/generate.cjs. Edit src/404.template.html, bukan file ini. -->
+<title>Halaman tidak ditemukan &ndash; CV Cahaya Terang</title>
+<meta name="robots" content="noindex">
+<script>
+  // Halaman 404 bisa tampil di alamat mana saja, jadi tentukan folder utama situs supaya
+  // CSS, gambar dan link tetap benar. GitHub Pages proyek: /nama-repo/ ; domain sendiri: /
+  (function () {
+    var base = "/", h = location.hostname.toLowerCase(), seg = location.pathname.split("/")[1] || "";
+    if (/\.github\.io$/.test(h) && seg && seg.toLowerCase() !== h) base = "/" + seg + "/";
+    if (location.protocol !== "file:") document.write('<base href="' + base + '">');
+    document.documentElement.classList.add("js");
+  })();
+</script>
+<meta name="theme-color" content="#182024">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans text-ink antialiased overflow-x-clip">
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="bar max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-6">
+    <a href="index.html" class="flex items-center gap-3 mr-auto" aria-label="CV Cahaya Terang, ke beranda">
+      <img src="assets/logo.png" alt="" width="69" height="88" class="logo-img">
+      <span class="leading-tight"><span class="block font-extrabold text-[17px] tracking-tight">CV Cahaya Terang</span><span class="block font-display text-[13px] font-semibold uppercase tracking-[.14em] text-brand-600">Supplier Besi &amp; Stainless</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center text-[15px] font-semibold" aria-label="Menu utama">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="produk.html" class="nav-link">Produk</a>
+      <a href="jasa.html" class="nav-link">Jasa</a>
+      <a href="index.html#tentang" class="nav-link">Tentang</a>
+      <a href="index.html#kontak" class="nav-link">Kontak</a>
+    </nav>
+    <a href="index.html#kontak" class="btn btn-primary btn-sm hidden sm:inline-flex">Minta penawaran</a>
+    <button id="menuBtn" class="menu-btn lg:hidden" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu">
+      <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-100 bg-white">
+    <nav class="max-w-7xl mx-auto px-4 py-3 grid gap-1 font-semibold" aria-label="Menu seluler">
+      <a href="index.html" class="px-4 py-3 hover:bg-paper">Beranda</a>
+      <a href="produk.html" class="px-4 py-3 hover:bg-paper">Produk</a>
+      <a href="jasa.html" class="px-4 py-3 hover:bg-paper">Jasa</a>
+      <a href="index.html#tentang" class="px-4 py-3 hover:bg-paper">Tentang</a>
+      <a href="index.html#kontak" class="btn btn-primary mt-2">Minta penawaran</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="paper-grid relative overflow-hidden min-h-[calc(100vh-var(--header-h)-var(--footer-h))] flex items-center">
+  <span class="pointer-events-none select-none absolute -right-6 lg:right-[4%] top-1/2 -translate-y-1/2 font-display font-bold leading-none text-[42vw] lg:text-[26rem] text-ink/[.04]" aria-hidden="true">404</span>
+  <div class="relative max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+    <div class="max-w-2xl" data-stagger>
+      <p class="eyebrow"><b>404</b>Halaman tidak ditemukan</p>
+      <h1 class="mt-5 text-4xl sm:text-[52px] leading-[1.05] font-extrabold text-balance">Maaf, halaman yang Anda cari tidak ada</h1>
+      <span class="rule mt-6"></span>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Mungkin link-nya salah ketik, atau halaman sudah dipindahkan. Coba cari produk yang Anda butuhkan, atau tanyakan langsung ke tim kami.</p>
+
+      <form action="produk.html" method="get" class="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl" role="search">
+        <label class="relative flex-1">
+          <span class="sr-only">Cari produk</span>
+          <svg viewBox="0 0 24 24" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input name="q" type="search" placeholder="Cari produk, misal: hollow 40x40" class="field field-search w-full">
+        </label>
+        <button type="submit" class="btn btn-dark">Cari produk</button>
+      </form>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="index.html" class="btn btn-primary">Kembali ke beranda</a>
+        <a data-wa="Halo CV Cahaya Terang, saya mencari produk berikut:" href="https://wa.me/6281359745886" class="btn btn-outline">Tanya via WhatsApp</a>
+      </div>
+
+      <div>
+        <p class="mt-10 font-display text-sm font-bold uppercase tracking-[.14em] text-slate-500">Atau lihat kategori</p>
+        <nav class="mt-3 flex flex-wrap gap-2" aria-label="Kategori produk">
+          <a href="produk-besi-profil.html" class="tab">Besi Profil<span class="tab-count">7</span></a>
+          <a href="produk-pipa-hollow.html" class="tab">Pipa &amp; Hollow<span class="tab-count">2</span></a>
+          <a href="produk-plat.html" class="tab">Plat<span class="tab-count">2</span></a>
+          <a href="produk-stainless.html" class="tab">Stainless<span class="tab-count">6</span></a>
+          <a href="produk-grating-wiremesh.html" class="tab">Grating &amp; Mesh<span class="tab-count">3</span></a>
+          <a href="produk-atap-perlengkapan.html" class="tab">Atap &amp; Perlengkapan<span class="tab-count">7</span></a>
+          <a href="jasa.html" class="tab">Jasa roll &amp; bending</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER (tetap di bawah layar) -->
+<footer class="site-footer text-xs sm:text-sm">
+  <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+    <p class="truncate">&copy; <span data-tahun>2026</span> CV Cahaya Terang<span class="hidden md:inline"> &middot; Supplier Besi &amp; Stainless, Jombang</span></p>
+    <div class="flex items-center gap-5 flex-none">
+      <a data-wa href="https://wa.me/6281359745886" class="inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><span data-wa-text>0813-5974-5886</span></a>
+      <a data-mail href="mailto:cvcahayaterang@gmail.com" class="hidden sm:inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-mail-text>cvcahayaterang@gmail.com</span></a>
+    </div>
+  </div>
+</footer>
+
+<a data-wa href="https://wa.me/6281359745886" class="wa-float" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24" class="w-7 h-7" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>
+</a>
+
+
+<script src="data.js" defer></script>
+<script src="render.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

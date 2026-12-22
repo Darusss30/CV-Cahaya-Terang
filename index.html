@@ -1,262 +1,413 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CV Cahaya Terang</title>
-<meta name="description" content="CV Cahaya Terang â€” supplier besi dan baja di Jombang, Jawa Timur. Besi beton, CNP, UNP, H-beam, plat, pipa, grating, wiremesh, atap, serta jasa roll dan bending.">
+<title>CV Cahaya Terang &ndash; Supplier Besi &amp; Stainless Jombang</title>
+<meta name="description" content="CV Cahaya Terang, supplier besi dan stainless di Jombang, Jawa Timur. Besi beton, siku, CNP, UNP, H-beam, pipa, hollow, plat, steel grating, aksesoris stainless, serta jasa roll dan bending semua jenis besi.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="CV Cahaya Terang">
+<meta property="og:title" content="CV Cahaya Terang &ndash; Supplier Besi &amp; Stainless Jombang">
+<meta property="og:description" content="Besi, stainless, steel grating dan jasa roll &amp; bending semua jenis besi. Melayani Jombang dan Jawa Timur.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="theme-color" content="#182024">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com/3.4.16"></script>
-<script src="tailwind.config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HardwareStore",
+  "name": "CV Cahaya Terang",
+  "description": "Supplier besi dan stainless serta jasa roll dan bending di Jombang, Jawa Timur.",
+  "image": "assets/og-image.jpg",
+  "telephone": "+62-813-5974-5886",
+  "email": "cvcahayaterang@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Jogoloyo Peterongan KM 70",
+    "addressLocality": "Sumobito, Jombang",
+    "addressRegion": "Jawa Timur",
+    "postalCode": "61483",
+    "addressCountry": "ID"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "16:00"
+  }],
+  "areaServed": "Jawa Timur"
+}
+</script>
 </head>
-<body class="font-sans text-ink bg-white antialiased overflow-x-clip">
+<body class="font-sans text-ink antialiased overflow-x-clip">
 
-<!-- NAV -->
-<header id="top" class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-slate-100">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center gap-6">
-    <a href="#beranda" class="flex items-center gap-3 mr-auto">
-      <img src="assets/logo-watermark.png" alt="Logo CV Cahaya Terang" class="w-11 h-11 object-contain">
-      <span class="leading-tight"><span class="block font-extrabold text-lg">CV <span class="g-text">Cahaya</span> Terang</span><span class="block text-xs text-slate-500">Supplier besi &amp; baja</span></span>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="bar max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-6">
+    <a href="index.html" class="flex items-center gap-3 mr-auto" aria-label="CV Cahaya Terang, ke beranda">
+      <img src="assets/logo.png" alt="" width="69" height="88" class="logo-img">
+      <span class="leading-tight"><span class="block font-extrabold text-[17px] tracking-tight">CV Cahaya Terang</span><span class="block font-display text-[13px] font-semibold uppercase tracking-[.14em] text-brand-600">Supplier Besi &amp; Stainless</span></span>
     </a>
-    <nav class="hidden lg:flex items-center gap-1 text-[15px] font-semibold text-slate-600" aria-label="Menu utama">
-      <a href="#produk" class="px-4 py-2.5 rounded-full hover:bg-brand-50 hover:text-brand-700">Produk</a>
-      <a href="#jasa" class="px-4 py-2.5 rounded-full hover:bg-brand-50 hover:text-brand-700">Jasa</a>
-      <a href="#galeri" class="px-4 py-2.5 rounded-full hover:bg-brand-50 hover:text-brand-700">Galeri</a>
-      <a href="#tentang" class="px-4 py-2.5 rounded-full hover:bg-brand-50 hover:text-brand-700">Tentang</a>
-      <a href="#faq" class="px-4 py-2.5 rounded-full hover:bg-brand-50 hover:text-brand-700">FAQ</a>
+    <nav class="hidden lg:flex items-center text-[15px] font-semibold" aria-label="Menu utama">
+      <a href="index.html" class="nav-link" aria-current="page">Beranda</a>
+      <a href="produk.html" class="nav-link">Produk</a>
+      <a href="jasa.html" class="nav-link">Jasa</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
     </nav>
-    <a href="#kontak" class="hidden sm:inline-flex items-center gap-2 h-11 px-5 rounded-full g-red text-white font-semibold shadow-soft transition">Minta penawaran</a>
-    <button id="menuBtn" class="lg:hidden grid place-items-center w-11 h-11 rounded-full bg-brand-50 text-brand-700" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu">
-      <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <a href="#kontak" class="btn btn-primary btn-sm hidden sm:inline-flex">Minta penawaran</a>
+    <button id="menuBtn" class="menu-btn lg:hidden" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu">
+      <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
     </button>
   </div>
   <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-100 bg-white">
     <nav class="max-w-7xl mx-auto px-4 py-3 grid gap-1 font-semibold" aria-label="Menu seluler">
-      <a href="#produk" class="px-4 py-3 rounded-xl hover:bg-brand-50">Produk</a>
-      <a href="#jasa" class="px-4 py-3 rounded-xl hover:bg-brand-50">Jasa</a>
-      <a href="#galeri" class="px-4 py-3 rounded-xl hover:bg-brand-50">Galeri</a>
-      <a href="#tentang" class="px-4 py-3 rounded-xl hover:bg-brand-50">Tentang</a>
-      <a href="#faq" class="px-4 py-3 rounded-xl hover:bg-brand-50">FAQ</a>
-      <a href="#kontak" class="mt-2 px-4 py-3 rounded-xl g-red text-white text-center">Minta penawaran</a>
+      <a href="index.html" class="px-4 py-3 bg-paper text-brand-600">Beranda</a>
+      <a href="produk.html" class="px-4 py-3 hover:bg-paper">Produk</a>
+      <a href="jasa.html" class="px-4 py-3 hover:bg-paper">Jasa</a>
+      <a href="#tentang" class="px-4 py-3 hover:bg-paper">Tentang</a>
+      <a href="#kontak" class="btn btn-primary mt-2">Minta penawaran</a>
     </nav>
   </div>
 </header>
 
 <main>
 <!-- HERO -->
-<section id="beranda" class="relative bg-gradient-to-br from-brand-50 via-white to-neutral-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-20 grid lg:grid-cols-2 gap-12 items-center">
-    <div class="reveal">
-      <span class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand-700 shadow-sm">
-        <span class="w-2 h-2 rounded-full bg-brand-600"></span> Melayani Jombang dan Jawa Timur
-      </span>
-      <h1 class="mt-6 text-4xl sm:text-5xl lg:text-[56px] font-extrabold leading-[1.08] tracking-tight text-balance">Mitra besi dan baja terpercaya untuk setiap proyek Anda</h1>
-      <p class="mt-5 text-lg text-slate-600 max-w-xl">CV Cahaya Terang menyediakan besi beton, CNP, UNP, H-beam, plat, pipa, grating, wiremesh dan atap â€” lengkap dengan jasa roll dan bending sesuai gambar kerja.</p>
+<section class="paper-grid relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24 grid lg:grid-cols-[1.05fr_1fr] gap-14 lg:gap-16 items-center">
+    <div data-stagger>
+      <p class="eyebrow"><span class="rule"></span>Jombang &middot; Jawa Timur</p>
+      <h1 class="mt-5 text-[40px] leading-[1.05] sm:text-5xl lg:text-[60px] font-extrabold text-balance">Supplier <span class="text-brand-600">besi &amp; stainless</span> untuk setiap proyek Anda</h1>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed max-w-xl">Besi beton, siku, CNP, UNP, H-beam, pipa, hollow, plat, steel grating dan aksesoris stainless &mdash; lengkap dengan jasa roll dan bending untuk semua jenis besi.</p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="#kontak" class="inline-flex items-center h-14 px-7 rounded-full g-red text-white font-semibold shadow-soft transition">Minta penawaran harga</a>
-        <a href="#produk" class="inline-flex items-center h-14 px-7 rounded-full bg-white text-ink font-semibold ring-1 ring-slate-200 hover:ring-brand-300 transition">Lihat produk</a>
+        <a href="#kontak" class="btn btn-primary btn-lg">Minta penawaran harga</a>
+        <a href="produk.html" class="btn btn-outline btn-lg">Lihat katalog
+          <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <dl class="mt-10 grid grid-cols-3 gap-4 max-w-lg">
-        <div class="rounded-2xl bg-white p-4 shadow-sm"><dt class="text-xs text-slate-500">Kategori</dt><dd class="text-2xl font-extrabold g-text">12</dd></div>
-        <div class="rounded-2xl bg-white p-4 shadow-sm"><dt class="text-xs text-slate-500">Jenis jasa</dt><dd class="text-2xl font-extrabold g-text">4</dd></div>
-        <div class="rounded-2xl bg-white p-4 shadow-sm"><dt class="text-xs text-slate-500">Area layanan</dt><dd class="text-2xl font-extrabold g-text">Jatim</dd></div>
+      <dl class="mt-10 grid grid-cols-3 border-t border-ink/10 max-w-xl">
+        <div class="pt-5 pr-3"><dt class="sr-only">Pembelian</dt><dd class="font-display text-xl sm:text-2xl font-bold uppercase leading-none">Eceran&ndash;proyek</dd><dd class="mt-1.5 text-xs sm:text-sm text-slate-500">Semua skala pembelian</dd></div>
+        <div class="pt-5 px-3 border-l border-ink/10"><dt class="sr-only">Bengkel</dt><dd class="font-display text-xl sm:text-2xl font-bold uppercase leading-none">Roll &amp; tekuk</dd><dd class="mt-1.5 text-xs sm:text-sm text-slate-500">Semua jenis besi</dd></div>
+        <div class="pt-5 pl-3 border-l border-ink/10"><dt class="sr-only">Pengiriman</dt><dd class="font-display text-xl sm:text-2xl font-bold uppercase leading-none">Se-Jawa Timur</dd><dd class="mt-1.5 text-xs sm:text-sm text-slate-500">Truk sendiri</dd></div>
       </dl>
     </div>
 
-    <div class="relative reveal">
-      <div class="relative aspect-[5/4] rounded-[32px] overflow-hidden g-blackred shadow-soft">
-        <img src="assets/products/steel-grating.jpg" alt="Stok steel grating galvanis CV Cahaya Terang" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
-      </div>
-      <div class="floaty absolute -left-8 -bottom-6 rounded-2xl bg-white p-4 pr-6 shadow-soft hidden sm:flex items-center gap-3">
-        <span class="grid place-items-center w-11 h-11 rounded-xl bg-brand-50 text-brand-600"><svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
-        <span><span class="block text-sm font-bold">Antar ke lokasi proyek</span><span class="block text-xs text-slate-500">Jombang &amp; sekitarnya</span></span>
-      </div>
-      <div class="floaty absolute -right-6 top-8 rounded-2xl bg-white p-4 pr-6 shadow-soft hidden sm:flex items-center gap-3" style="animation-delay:-3s">
-        <span class="grid place-items-center w-11 h-11 rounded-xl bg-neutral-100 text-ink"><svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18a8 8 0 0 1 16 0"/><circle cx="12" cy="18" r="2"/></svg></span>
-        <span><span class="block text-sm font-bold">Jasa roll &amp; bending</span><span class="block text-xs text-slate-500">Sesuai gambar kerja</span></span>
+    <div class="reveal frame mx-3 sm:mx-0" style="--d:200ms">
+      <div class="relative aspect-[5/4] rounded-[10px] overflow-hidden bg-paper-2 shadow-soft">
+        <img src="assets/hero.webp" alt="Stok steel grating galvanis di gudang CV Cahaya Terang" width="1000" height="800" class="fade absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+        <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/50 to-transparent"></div>
+        <p class="absolute left-4 bottom-4 flex items-center gap-2 text-white text-sm font-semibold"><span class="w-2 h-2 rounded-full bg-brand-500"></span>Stok steel grating galvanis</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WHY US -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-    <div class="reveal rounded-3xl bg-slate-50 p-6 hover:bg-brand-50 transition">
-      <svg viewBox="0 0 24 24" class="w-10 h-10 text-brand-600" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5v10H3z"/><path d="M8 19v-6h8v6"/></svg>
-      <h3 class="mt-4 font-bold text-lg">Stok lengkap</h3><p class="mt-1 text-slate-600 text-[15px]">Profil baja, plat, pipa, grating, wiremesh hingga atap dalam satu tempat.</p>
+<!-- KEUNGGULAN -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10" data-stagger>
+    <div class="border-t-2 border-ink pt-5">
+      <p class="font-display text-lg font-bold text-brand-600">01</p>
+      <h3 class="mt-2 font-bold text-lg">Stok lengkap</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Profil besi, pipa, hollow, plat, grating hingga aksesoris stainless dalam satu tempat.</p>
     </div>
-    <div class="reveal rounded-3xl bg-slate-50 p-6 hover:bg-brand-50 transition">
-      <svg viewBox="0 0 24 24" class="w-10 h-10 text-brand-600" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
-      <h3 class="mt-4 font-bold text-lg">Respons cepat</h3><p class="mt-1 text-slate-600 text-[15px]">Kirim daftar kebutuhan via WhatsApp, tim kami segera membalas dengan penawaran harga.</p>
+    <div class="border-t-2 border-ink pt-5">
+      <p class="font-display text-lg font-bold text-brand-600">02</p>
+      <h3 class="mt-2 font-bold text-lg">Respons cepat</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Kirim daftar kebutuhan via WhatsApp, tim kami segera membalas dengan penawaran harga.</p>
     </div>
-    <div class="reveal rounded-3xl bg-slate-50 p-6 hover:bg-brand-50 transition">
-      <svg viewBox="0 0 24 24" class="w-10 h-10 text-brand-600" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 18a8 8 0 0 1 16 0"/><path d="M12 4v4M5 9l2 2M19 9l-2 2"/></svg>
-      <h3 class="mt-4 font-bold text-lg">Bisa custom</h3><p class="mt-1 text-slate-600 text-[15px]">Potong, roll dan tekuk di bengkel sendiri, material siap pasang.</p>
+    <div class="border-t-2 border-ink pt-5">
+      <p class="font-display text-lg font-bold text-brand-600">03</p>
+      <h3 class="mt-2 font-bold text-lg">Roll &amp; bending</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Semua jenis besi bisa di-roll dan ditekuk di bengkel sendiri, material siap pasang.</p>
     </div>
-    <div class="reveal rounded-3xl bg-slate-50 p-6 hover:bg-brand-50 transition">
-      <svg viewBox="0 0 24 24" class="w-10 h-10 text-brand-600" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-      <h3 class="mt-4 font-bold text-lg">Lokasi strategis</h3><p class="mt-1 text-slate-600 text-[15px]">Gudang di Jl. Raya Jogoloyo Peterongan, Sumobito â€” mudah dijangkau kendaraan angkut.</p>
+    <div class="border-t-2 border-ink pt-5">
+      <p class="font-display text-lg font-bold text-brand-600">04</p>
+      <h3 class="mt-2 font-bold text-lg">Lokasi strategis</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Gudang di Jl. Raya Jogoloyo Peterongan, Sumobito &mdash; mudah dijangkau kendaraan angkut.</p>
     </div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section id="produk" class="bg-slate-50 py-20">
+<!-- PRODUK UNGGULAN -->
+<section id="produk" class="bg-paper py-20 lg:py-24">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="reveal flex flex-wrap items-end justify-between gap-6">
-      <div><p class="font-semibold text-brand-600">Katalog</p><h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Produk kami</h2></div>
-      <p class="max-w-md text-slate-600">Pilih kategori, lalu tanyakan ukuran dan stok terbaru langsung ke tim kami.</p>
-    </div>
-    <div id="tabs" class="reveal mt-8 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Kategori produk"></div>
-    <div id="grid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite"></div>
-    <div class="mt-8 text-center"><button id="more" type="button" class="h-12 px-6 rounded-full bg-white ring-1 ring-slate-200 font-semibold hover:ring-brand-300 transition">Tampilkan semua produk</button></div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="jasa" class="py-20">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.3fr] gap-12 items-center">
-    <div class="reveal">
-      <p class="font-semibold text-brand-600">Layanan bengkel</p>
-      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Jasa roll dan bending presisi</h2>
-      <p class="mt-4 text-slate-600 text-lg">Kirim gambar kerja atau ukuran radius. Kami bentuk material sesuai kebutuhan kanopi, tangki, kubah, rangka dan tiang PJU.</p>
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Plat</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Pipa</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Holo</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Siku</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Besi AS (round bar)</span>
+      <div>
+        <p class="eyebrow"><b>01</b>Katalog</p>
+        <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Produk unggulan</h2>
       </div>
-      <a href="#kontak" class="mt-8 inline-flex items-center h-12 px-6 rounded-full g-redblack text-white font-semibold shadow-soft transition">Konsultasikan pekerjaan Anda</a>
+      <p class="max-w-md text-slate-600 leading-relaxed">Produk yang paling sering dipesan. Lihat katalog lengkap beserta ukuran yang tersedia.</p>
     </div>
-    <div id="svc" class="grid sm:grid-cols-2 gap-5"></div>
+    <nav class="reveal mt-8 -mx-4 px-4 lg:mx-0 lg:px-0 flex lg:flex-wrap gap-2 overflow-x-auto pb-1 no-scrollbar" aria-label="Kategori produk">
+      <!-- AUTO:kategori-links -->
+      <a href="produk-besi-profil.html" class="tab">Besi Profil<span class="tab-count">7</span></a>
+      <a href="produk-pipa-hollow.html" class="tab">Pipa &amp; Hollow<span class="tab-count">2</span></a>
+      <a href="produk-plat.html" class="tab">Plat<span class="tab-count">2</span></a>
+      <a href="produk-stainless.html" class="tab">Stainless<span class="tab-count">6</span></a>
+      <a href="produk-grating-wiremesh.html" class="tab">Grating &amp; Mesh<span class="tab-count">3</span></a>
+      <a href="produk-atap-perlengkapan.html" class="tab">Atap &amp; Perlengkapan<span class="tab-count">7</span></a>
+      <!-- /AUTO:kategori-links -->
+    </nav>
+    <div id="featured" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- AUTO:featured -->
+      <article class="product-card group" id="besi-beton">
+      <div class="thumb">
+      <img src="assets/produk/besi-beton.webp" alt="Besi beton" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-besi-profil.html" class="badge hover:text-brand-600">Besi Profil</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Besi beton</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Besi ulir dan polos untuk tulangan kolom, balok, sloof dan pelat lantai.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip chip-muted">Berbagai ukuran &mdash; tanyakan stok</li></ul>
+      
+      
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Besi%20beton." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <article class="product-card group" id="pipa-kotak-hollow">
+      <div class="thumb">
+      <img src="assets/produk/hollow.webp" alt="Pipa kotak (hollow)" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-pipa-hollow.html" class="badge hover:text-brand-600">Pipa &amp; Hollow</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Pipa kotak (hollow)</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Untuk pagar, teralis, rangka plafon, kanopi dan furnitur. Tebal 0,9–1,8 mm.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip">15 × 15</li><li class="chip">17 × 17</li><li class="chip">20 × 20</li><li class="chip">25 × 25</li><li class="chip hidden" data-extra>30 × 30</li><li class="chip hidden" data-extra>35 × 35</li><li class="chip hidden" data-extra>40 × 40</li><li class="chip hidden" data-extra>45 × 45</li><li class="chip hidden" data-extra>50 × 50</li><li class="chip hidden" data-extra>15 × 35</li><li class="chip hidden" data-extra>20 × 40</li><li class="chip hidden" data-extra>30 × 60</li><li class="chip hidden" data-extra>35 × 55</li><li class="chip hidden" data-extra>40 × 60</li><li class="chip hidden" data-extra>40 × 80</li><li class="chip hidden" data-extra>50 × 100</li></ul>
+      <button type="button" class="chip-more" data-more>+12 ukuran lainnya</button>
+      <p class="mt-3 text-xs text-slate-500 leading-relaxed hidden" data-extra>Ukuran dalam mm. Kode warna tebal: putih 0,9 · oranye 1,0 · kuning 1,2 · hijau 1,3 · biru 1,4 · merah 1,6 · ungu 1,8 mm.</p>
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Pipa%20kotak%20(hollow)." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <article class="product-card group" id="besi-unp-kanal-u">
+      <div class="thumb">
+      <img src="assets/produk/unp.webp" alt="Besi UNP (kanal U)" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-besi-profil.html" class="badge hover:text-brand-600">Besi Profil</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Besi UNP (kanal U)</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Kanal U untuk rangka struktur, balok ringan dan dudukan mesin.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip">UNP 50 (5 × 3,5 cm)</li><li class="chip">UNP 65 (6,5 × 4 cm)</li><li class="chip">UNP 80 (8 × 4,5 cm)</li><li class="chip">UNP 100 (10 × 5 cm)</li><li class="chip hidden" data-extra>UNP 120 (12 × 5,5 cm)</li><li class="chip hidden" data-extra>UNP 200 (20 × 7,5 cm)</li></ul>
+      <button type="button" class="chip-more" data-more>+2 ukuran lainnya</button>
+      
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Besi%20UNP%20(kanal%20U)." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <article class="product-card group" id="plat-hitam">
+      <div class="thumb">
+      <img src="assets/produk/plat-hitam.webp" alt="Plat hitam" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-plat.html" class="badge hover:text-brand-600">Plat</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Plat hitam</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Plat lembaran untuk fabrikasi, base plate, dudukan dan rangka.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip chip-muted">Berbagai ukuran &mdash; tanyakan stok</li></ul>
+      
+      
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Plat%20hitam." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <article class="product-card group" id="steel-grating-galvanis">
+      <div class="thumb">
+      <img src="assets/produk/steel-grating.webp" alt="Steel grating galvanis" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-grating-wiremesh.html" class="badge hover:text-brand-600">Grating &amp; Mesh</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Steel grating galvanis</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Penutup saluran, lantai kerja dan catwalk. Bisa potong dan lubang custom.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip">Bearing bar 25 × 3 mm, pitch 30 × 100</li><li class="chip">Bearing bar 25 × 5 mm, pitch 30 × 100</li><li class="chip">Ukuran custom</li></ul>
+      
+      
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Steel%20grating%20galvanis." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <article class="product-card group" id="ring-bintang-stainless">
+      <div class="thumb">
+      <img src="assets/produk/ring-bintang.webp" alt="Ring bintang stainless" width="800" height="600" loading="lazy" class="fade">
+      <a href="produk-stainless.html" class="badge hover:text-brand-600">Stainless</a>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+      <h3 class="text-lg font-bold tracking-tight">Ring bintang stainless</h3>
+      <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">Ornamen lingkaran stainless untuk pagar, pintu dan teralis.</p>
+      <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Ukuran tersedia"><li class="chip">Original (10)</li><li class="chip">Bunga (10)</li><li class="chip">Mercy (10)</li><li class="chip">Allah (10)</li><li class="chip hidden" data-extra>Muhammad (10)</li><li class="chip hidden" data-extra>Muhammad (12)</li></ul>
+      <button type="button" class="chip-more" data-more>+2 ukuran lainnya</button>
+      
+      <a href="https://wa.me/6281359745886?text=Halo%20CV%20Cahaya%20Terang%2C%20saya%20ingin%20tanya%20stok%20dan%20harga%20Ring%20bintang%20stainless." target="_blank" rel="noopener" class="card-link mt-auto pt-5">Tanya stok &amp; harga <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </article>
+      <!-- /AUTO:featured -->
+    </div>
+    <div class="reveal mt-10 text-center">
+      <a href="produk.html" class="btn btn-dark btn-lg"><span>Lihat semua <span data-jumlah-produk>27</span> produk</span>
+        <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="py-20 g-blackred text-white relative overflow-hidden">
-  <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-brand-600/35 blur-3xl" aria-hidden="true"></div>
-  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="reveal text-center max-w-2xl mx-auto">
-      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Pesan dalam 4 langkah mudah</h2>
-      <p class="mt-3 text-neutral-300">Dari daftar kebutuhan sampai material tiba di lokasi proyek.</p>
+<!-- JASA -->
+<section id="jasa" class="py-20 lg:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-16 items-center">
+    <div class="reveal">
+      <p class="eyebrow"><b>02</b>Layanan bengkel</p>
+      <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Jasa roll &amp; bending semua jenis besi</h2>
+      <p class="mt-4 text-slate-600 text-lg leading-relaxed">Kirim gambar kerja atau ukuran radius. Kami bentuk material menjadi silinder, cincin, kerucut, busur, U-bend atau tekukan sesuai kebutuhan kanopi, tangki, kubah dan rangka.</p>
+      <p class="mt-7 font-display text-sm font-bold uppercase tracking-[.14em] text-slate-500">Material yang bisa dikerjakan</p>
+      <div class="mt-3 flex flex-wrap gap-2" data-material>
+        <span class="mat">Plat</span><span class="mat">Pipa</span><span class="mat">Hollow</span><span class="mat">Siku</span><span class="mat">Besi AS</span><span class="mat">UNP</span><span class="mat mat-all">Semua jenis besi bisa</span>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="jasa.html" class="btn btn-dark">Lihat detail jasa
+          <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a data-wa="Halo CV Cahaya Terang, saya ingin konsultasi jasa roll / bending." href="https://wa.me/6281359745886" class="btn btn-outline">Konsultasi via WhatsApp</a>
+      </div>
     </div>
-    <ol class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <li class="reveal rounded-3xl bg-white/10 ring-1 ring-white/15 p-6"><span class="grid place-items-center w-11 h-11 rounded-full g-red text-white font-extrabold">1</span><h3 class="mt-4 font-bold text-lg">Kirim kebutuhan</h3><p class="mt-1 text-neutral-300 text-[15px]">Jenis, ukuran, ketebalan, jumlah â€” atau foto gambar kerja.</p></li>
-      <li class="reveal rounded-3xl bg-white/10 ring-1 ring-white/15 p-6"><span class="grid place-items-center w-11 h-11 rounded-full g-red text-white font-extrabold">2</span><h3 class="mt-4 font-bold text-lg">Terima penawaran</h3><p class="mt-1 text-neutral-300 text-[15px]">Harga dan ketersediaan stok terbaru kami kirimkan.</p></li>
-      <li class="reveal rounded-3xl bg-white/10 ring-1 ring-white/15 p-6"><span class="grid place-items-center w-11 h-11 rounded-full g-red text-white font-extrabold">3</span><h3 class="mt-4 font-bold text-lg">Konfirmasi pesanan</h3><p class="mt-1 text-neutral-300 text-[15px]">Material disiapkan atau dikerjakan di bengkel.</p></li>
-      <li class="reveal rounded-3xl bg-white/10 ring-1 ring-white/15 p-6"><span class="grid place-items-center w-11 h-11 rounded-full g-red text-white font-extrabold">4</span><h3 class="mt-4 font-bold text-lg">Kirim ke lokasi</h3><p class="mt-1 text-neutral-300 text-[15px]">Diantar ke proyek atau diambil langsung di gudang.</p></li>
+    <div id="galeri-jasa" data-limit="4" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
+  </div>
+</section>
+
+<!-- PENGIRIMAN (foto selebar layar) -->
+<section class="relative isolate overflow-hidden text-white on-dark">
+  <img src="assets/pengiriman.webp" alt="Truk milik CV Cahaya Terang memuat besi untuk dikirim ke lokasi proyek" width="1600" height="760" loading="lazy" class="fade absolute inset-0 -z-10 w-full h-full object-cover">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/85 to-ink/30"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+    <div class="reveal max-w-xl">
+      <p class="eyebrow"><b>03</b>Pengiriman</p>
+      <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Diantar armada truk sendiri ke lokasi proyek</h2>
+      <p class="mt-4 text-lg text-neutral-300 leading-relaxed">Material dikirim dengan truk milik CV Cahaya Terang dari gudang Jombang ke berbagai kota di Jawa Timur, sehingga jadwal pengiriman lebih mudah diatur. Bisa juga diambil sendiri di gudang.</p>
+      <div class="mt-7 flex flex-wrap gap-2">
+        <span class="mat mat-all">Jombang</span>
+        <span class="mat">Mojokerto</span>
+        <span class="mat">Kediri</span>
+        <span class="mat">Nganjuk</span>
+        <span class="mat">Lamongan</span>
+        <span class="mat">Surabaya</span>
+        <span class="mat">Sidoarjo</span>
+      </div>
+      <a data-wa="Halo CV Cahaya Terang, apakah bisa kirim ke kota saya?" href="https://wa.me/6281359745886" class="mt-8 btn btn-ghost">Kota lain? Tanyakan
+        <svg viewBox="0 0 24 24" class="arrow w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CARA PESAN -->
+<section class="py-20 lg:py-24 bg-paper">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal max-w-2xl">
+      <p class="eyebrow"><b>04</b>Cara pesan</p>
+      <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Pesan dalam 4 langkah mudah</h2>
+    </div>
+    <ol class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10" data-stagger>
+      <li class="relative border-t border-ink/15 pt-6"><span class="absolute -top-px left-0 w-12 h-[3px] bg-brand-600"></span><span class="font-display text-5xl font-bold text-ink/15 leading-none">01</span><h3 class="mt-3 font-bold text-lg">Kirim kebutuhan</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Jenis, ukuran, ketebalan, jumlah &mdash; atau foto gambar kerja.</p></li>
+      <li class="relative border-t border-ink/15 pt-6"><span class="absolute -top-px left-0 w-12 h-[3px] bg-brand-600"></span><span class="font-display text-5xl font-bold text-ink/15 leading-none">02</span><h3 class="mt-3 font-bold text-lg">Terima penawaran</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Harga dan ketersediaan stok terbaru kami kirimkan.</p></li>
+      <li class="relative border-t border-ink/15 pt-6"><span class="absolute -top-px left-0 w-12 h-[3px] bg-brand-600"></span><span class="font-display text-5xl font-bold text-ink/15 leading-none">03</span><h3 class="mt-3 font-bold text-lg">Konfirmasi pesanan</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Material disiapkan atau dikerjakan di bengkel.</p></li>
+      <li class="relative border-t border-ink/15 pt-6"><span class="absolute -top-px left-0 w-12 h-[3px] bg-brand-600"></span><span class="font-display text-5xl font-bold text-ink/15 leading-none">04</span><h3 class="mt-3 font-bold text-lg">Kirim ke lokasi</h3><p class="mt-1.5 text-slate-600 text-[15px] leading-relaxed">Diantar ke proyek atau diambil langsung di gudang.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- GALLERY -->
-<section id="galeri" class="py-20">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="reveal flex flex-wrap items-end justify-between gap-6">
-      <div><p class="font-semibold text-brand-600">Galeri</p><h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Gudang dan hasil pekerjaan</h2></div>
-      <p class="max-w-md text-slate-600">Lihat stok material dan contoh pekerjaan dari gudang CV Cahaya Terang.</p>
-    </div>
-    <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4 lg:auto-rows-[200px]">
-      <figure class="reveal col-span-2 lg:row-span-2 rounded-3xl min-h-[220px] relative overflow-hidden m-0"><img src="assets/products/roll-service.jpg" alt="Pekerjaan roll profil baja" loading="lazy" class="absolute inset-0 w-full h-full object-cover"><figcaption class="absolute left-4 bottom-4 rounded-full bg-white/90 px-4 py-1.5 text-sm font-semibold">Hasil pekerjaan roll</figcaption></figure>
-      <figure class="reveal rounded-3xl min-h-[160px] relative overflow-hidden m-0"><img src="assets/products/cnp-125.jpg" alt="Stok profil baja CNP" loading="lazy" class="absolute inset-0 w-full h-full object-cover"><figcaption class="absolute left-3 bottom-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Profil baja</figcaption></figure>
-      <figure class="reveal rounded-3xl min-h-[160px] relative overflow-hidden m-0"><img src="assets/products/pipa-galvanis.jpg" alt="Stok pipa galvanis" loading="lazy" class="absolute inset-0 w-full h-full object-cover"><figcaption class="absolute left-3 bottom-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Pipa galvanis</figcaption></figure>
-      <figure class="reveal rounded-3xl min-h-[160px] relative overflow-hidden m-0"><img src="assets/products/hollow-30x30.jpg" alt="Stok pipa kotak hollow" loading="lazy" class="absolute inset-0 w-full h-full object-cover"><figcaption class="absolute left-3 bottom-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Pipa kotak</figcaption></figure>
-      <figure class="reveal rounded-3xl min-h-[160px] relative overflow-hidden m-0"><img src="assets/products/steel-grating.jpg" alt="Spesifikasi steel grating galvanis" loading="lazy" class="absolute inset-0 w-full h-full object-cover"><figcaption class="absolute left-3 bottom-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Steel grating</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="tentang" class="py-20 bg-slate-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-    <div class="reveal rounded-[32px] bg-white p-8 sm:p-10 shadow-soft">
-      <h3 class="font-bold text-lg">Area layanan</h3>
-      <p class="mt-1 text-slate-600 text-[15px]">Pengiriman dari gudang Jombang ke berbagai kota di Jawa Timur.</p>
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="rounded-full g-red text-white px-4 py-2 text-sm font-semibold">Jombang</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Mojokerto</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Kediri</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Nganjuk</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Lamongan</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Surabaya</span>
-        <span class="rounded-full bg-brand-50 text-brand-700 px-4 py-2 text-sm font-semibold">Sidoarjo</span>
-        <span class="rounded-full bg-slate-100 text-slate-600 px-4 py-2 text-sm font-semibold">Kota lain? Tanyakan</span>
+<!-- TENTANG -->
+<section id="tentang" class="py-20 lg:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-14 lg:gap-16 items-center">
+    <div class="reveal frame mx-3 sm:mx-0 order-last lg:order-first">
+      <div class="grid grid-cols-3 gap-3">
+        <figure class="relative col-span-3 m-0">
+          <img src="assets/toko-depan.webp" alt="Tampak depan Toko Besi CV Cahaya Terang di Jl. Raya Jogoloyo Peterongan, Sumobito, Jombang" width="1221" height="906" loading="lazy" class="fade w-full aspect-[4/3] object-cover rounded-[10px]">
+          <figcaption class="absolute left-3 bottom-3 rounded-md bg-white/90 px-3 py-1.5 text-xs font-semibold shadow-sm">Toko &amp; gudang kami di Sumobito, Jombang</figcaption>
+        </figure>
+        <img src="assets/jasa/roll-silinder.webp" alt="Pengerjaan roll plat silinder di bengkel" width="1000" height="750" loading="lazy" class="fade w-full aspect-[4/3] object-cover rounded-[10px]">
+        <img src="assets/produk/plat-hitam.webp" alt="Stok plat hitam di gudang" width="800" height="600" loading="lazy" class="fade w-full aspect-[4/3] object-cover rounded-[10px]">
+        <img src="assets/produk/ring-bintang.webp" alt="Ornamen ring bintang stainless" width="800" height="600" loading="lazy" class="fade w-full aspect-[4/3] object-cover rounded-[10px]">
       </div>
-      <p class="mt-6 text-xs text-slate-400">Daftar kota contoh â€” sesuaikan dengan area pengiriman sebenarnya.</p>
     </div>
     <div class="reveal">
-      <p class="font-semibold text-brand-600">Tentang kami</p>
-      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Perdagangan dan jasa besi baja dari Jombang</h2>
-      <p class="mt-4 text-lg text-slate-600">CV Cahaya Terang melayani kontraktor, bengkel las, toko bangunan dan pemilik rumah. Selain menjual material, kami membantu menghitung kebutuhan, memotong dan membentuk besi sesuai ukuran â€” supaya material langsung siap dipasang saat tiba di lokasi.</p>
-      <ul class="mt-6 grid gap-3 text-[15px]">
-        <li class="flex gap-3"><svg viewBox="0 0 24 24" class="w-6 h-6 flex-none text-brand-600" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg>Melayani pembelian eceran sampai partai proyek</li>
-        <li class="flex gap-3"><svg viewBox="0 0 24 24" class="w-6 h-6 flex-none text-brand-600" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg>Bengkel roll dan bending sendiri</li>
-        <li class="flex gap-3"><svg viewBox="0 0 24 24" class="w-6 h-6 flex-none text-brand-600" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg>Bisa diantar atau diambil langsung di gudang</li>
+      <p class="eyebrow"><b>05</b>Tentang kami</p>
+      <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Perdagangan dan jasa besi &amp; stainless dari Jombang</h2>
+      <p class="mt-4 text-lg text-slate-600 leading-relaxed">CV Cahaya Terang melayani kontraktor, bengkel las, toko bangunan dan pemilik rumah. Selain menjual material, kami membantu menghitung kebutuhan, memotong dan membentuk besi sesuai ukuran &mdash; supaya material langsung siap dipasang saat tiba di lokasi.</p>
+      <ul class="mt-7 grid gap-3 text-[15px] font-medium">
+        <li class="flex items-center gap-3"><span class="grid place-items-center w-7 h-7 rounded-md bg-brand-600 text-white flex-none"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Melayani pembelian eceran sampai partai proyek</li>
+        <li class="flex items-center gap-3"><span class="grid place-items-center w-7 h-7 rounded-md bg-brand-600 text-white flex-none"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Bengkel roll dan bending sendiri</li>
+        <li class="flex items-center gap-3"><span class="grid place-items-center w-7 h-7 rounded-md bg-brand-600 text-white flex-none"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Bisa diantar atau diambil langsung di gudang</li>
       </ul>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="py-20">
-  <div class="max-w-3xl mx-auto px-4 sm:px-6">
-    <div class="reveal text-center"><p class="font-semibold text-brand-600">FAQ</p><h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Pertanyaan yang sering diajukan</h2></div>
-    <div id="faqList" class="mt-10 grid gap-3"></div>
+<section id="faq" class="py-20 lg:py-24 bg-paper">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-16">
+    <div class="reveal">
+      <p class="eyebrow"><b>06</b>FAQ</p>
+      <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Pertanyaan yang sering diajukan</h2>
+      <p class="mt-4 text-slate-600 leading-relaxed">Belum menemukan jawabannya? Tanyakan langsung ke tim kami.</p>
+      <a data-wa href="https://wa.me/6281359745886" class="mt-6 btn btn-outline">Chat WhatsApp</a>
+    </div>
+    <div id="faqList" class="reveal border-t border-[#e2e0d9]"></div>
   </div>
 </section>
 
-<!-- CTA + CONTACT -->
-<section id="kontak" class="pb-20">
+<!-- KONTAK -->
+<section id="kontak" class="py-20 lg:py-24">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="reveal rounded-[36px] g-redblack text-white p-6 sm:p-10 lg:p-14 grid lg:grid-cols-[1fr_1.1fr] gap-10 relative overflow-hidden">
-      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-white/15 blur-3xl" aria-hidden="true"></div>
-      <div class="relative">
-        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Siap memulai proyek? Minta penawaran sekarang</h2>
-        <p class="mt-4 text-brand-100 text-lg">Isi formulir, pesan Anda langsung tersusun di WhatsApp dan siap dikirim ke tim kami.</p>
-        <dl class="mt-8 grid gap-5">
-          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-white/15 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><dt class="text-sm text-brand-100">Alamat gudang</dt><dd class="font-semibold">Jl. Raya Jogoloyo Peterongan KM 70, Sumobito, Kab. Jombang, Jawa Timur 61483</dd></div></div>
-          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-white/15 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span><div><dt class="text-sm text-brand-100">WhatsApp</dt><dd class="font-semibold" id="waText"></dd></div></div>
-          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-white/15 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><dt class="text-sm text-brand-100">Email</dt><dd class="font-semibold" id="mailText"></dd></div></div>
-          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-white/15 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><dt class="text-sm text-brand-100">Jam buka</dt><dd class="font-semibold" id="hoursText"></dd></div></div>
+    <div class="reveal steel on-dark rounded-[14px] border-t-4 border-brand-600 p-6 sm:p-10 lg:p-14 grid lg:grid-cols-[1fr_1.1fr] gap-10 overflow-hidden">
+      <div>
+        <p class="eyebrow"><b>07</b>Kontak</p>
+        <h2 class="mt-3 text-3xl sm:text-[42px] leading-tight font-extrabold">Siap memulai proyek? Minta penawaran sekarang</h2>
+        <p class="mt-4 text-neutral-300 text-lg leading-relaxed">Isi formulir, pesan Anda langsung tersusun di WhatsApp dan siap dikirim ke tim kami.</p>
+        <dl class="mt-9 grid gap-6">
+          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-md bg-white/10 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><dt class="text-sm text-neutral-400">Alamat gudang</dt><dd class="font-semibold">Jl. Raya Jogoloyo Peterongan KM 70, Sumobito, Kab. Jombang, Jawa Timur 61483</dd><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Raya+Jogoloyo+Peterongan+KM+70+Sumobito+Jombang" target="_blank" rel="noopener" class="mt-1 inline-block text-sm underline underline-offset-4 text-neutral-300 hover:text-white">Buka petunjuk arah di Google Maps</a></dd></div></div>
+          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-md bg-white/10 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span><div><dt class="text-sm text-neutral-400">WhatsApp</dt><dd class="font-semibold"><a data-wa href="https://wa.me/6281359745886" class="hover:underline" data-wa-text>0813-5974-5886</a></dd></div></div>
+          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-md bg-white/10 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><dt class="text-sm text-neutral-400">Email</dt><dd class="font-semibold break-all"><a data-mail href="mailto:cvcahayaterang@gmail.com" class="hover:underline" data-mail-text>cvcahayaterang@gmail.com</a></dd></div></div>
+          <div class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-md bg-white/10 flex-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><dt class="text-sm text-neutral-400">Jam buka</dt><dd class="font-semibold" data-jam>Senin&ndash;Sabtu, 08.00&ndash;16.00 WIB</dd></div></div>
         </dl>
       </div>
-      <form id="f" class="relative rounded-3xl bg-white text-ink p-6 sm:p-8 grid gap-4" novalidate>
+      <form id="f" class="rounded-[10px] bg-white text-ink p-6 sm:p-8 grid gap-4 content-start" novalidate>
+        <h3 class="font-bold text-xl">Formulir penawaran</h3>
         <div class="grid sm:grid-cols-2 gap-4">
-          <label class="grid gap-1.5 text-sm font-semibold">Nama<input id="nm" autocomplete="name" class="h-12 rounded-xl border border-slate-200 px-4 text-base font-normal focus:outline-none focus:ring-2 focus:ring-brand-500"></label>
-          <label class="grid gap-1.5 text-sm font-semibold">Lokasi proyek<input id="kota" placeholder="Misal: Mojokerto" class="h-12 rounded-xl border border-slate-200 px-4 text-base font-normal focus:outline-none focus:ring-2 focus:ring-brand-500"></label>
+          <label class="grid gap-1.5 text-sm font-semibold">Nama<input id="nm" autocomplete="name" class="field"></label>
+          <label class="grid gap-1.5 text-sm font-semibold">Lokasi proyek<input id="kota" placeholder="Misal: Mojokerto" class="field"></label>
         </div>
-        <label class="grid gap-1.5 text-sm font-semibold">Kategori<select id="kat" class="h-12 rounded-xl border border-slate-200 px-4 text-base font-normal bg-white focus:outline-none focus:ring-2 focus:ring-brand-500"></select></label>
-        <label class="grid gap-1.5 text-sm font-semibold">Detail kebutuhan<textarea id="det" rows="4" placeholder="Misal: Besi ulir 13 mm Ã— 50 batang, CNP 125 Ã— 2,3 mm Ã— 20 batang" class="rounded-xl border border-slate-200 px-4 py-3 text-base font-normal focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea></label>
-        <button type="submit" class="h-14 rounded-full g-red text-white font-semibold shadow-soft transition">Kirim lewat WhatsApp</button>
+        <label class="grid gap-1.5 text-sm font-semibold">Kategori<select id="kat" class="field"></select></label>
+        <label class="grid gap-1.5 text-sm font-semibold">Detail kebutuhan<textarea id="det" rows="4" placeholder="Misal: Besi UNP 100 &times; 20 batang, hollow 40 &times; 40 &times; 1,2 mm &times; 50 batang" class="field"></textarea></label>
+        <button type="submit" class="btn btn-primary btn-lg w-full">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Kirim lewat WhatsApp</button>
         <p id="out" class="text-sm text-slate-500" role="status"></p>
       </form>
+    </div>
+
+    <div class="reveal mt-5 rounded-[10px] overflow-hidden ring-1 ring-black/5 bg-paper-2 aspect-[4/3] sm:aspect-[21/8]">
+      <iframe title="Peta lokasi gudang CV Cahaya Terang" src="https://www.google.com/maps?q=Jl.+Raya+Jogoloyo+Peterongan+KM+70,+Sumobito,+Jombang&amp;output=embed" class="w-full h-full border-0 grayscale-[.35]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="bg-ink text-slate-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
-    <div class="lg:col-span-2">
-      <div class="flex items-center gap-3"><span class="grid place-items-center w-12 h-12 rounded-xl bg-white"><img src="assets/logo-watermark.png" alt="" class="w-10 h-10 object-contain"></span><span class="font-extrabold text-white text-lg">CV Cahaya Terang</span></div>
-      <p class="mt-4 max-w-sm text-[15px]">Supplier besi dan baja serta jasa roll dan bending di Jombang, Jawa Timur.</p>
+<!-- FOOTER (tetap di bawah layar) -->
+<footer class="site-footer text-xs sm:text-sm">
+  <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+    <p class="truncate">&copy; <span data-tahun>2026</span> CV Cahaya Terang<span class="hidden md:inline"> &middot; Supplier Besi &amp; Stainless, Jombang</span></p>
+    <div class="flex items-center gap-5 flex-none">
+      <a data-wa href="https://wa.me/6281359745886" class="inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><span data-wa-text>0813-5974-5886</span></a>
+      <a data-mail href="mailto:cvcahayaterang@gmail.com" class="hidden sm:inline-flex items-center gap-1.5"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-mail-text>cvcahayaterang@gmail.com</span></a>
     </div>
-    <div><h3 class="font-bold text-white">Produk</h3><ul class="mt-3 grid gap-2 text-[15px]"><li><a href="#produk" class="hover:text-white">Besi beton &amp; profil</a></li><li><a href="#produk" class="hover:text-white">Plat &amp; pipa</a></li><li><a href="#produk" class="hover:text-white">Grating &amp; wiremesh</a></li><li><a href="#produk" class="hover:text-white">Atap &amp; tiang PJU</a></li></ul></div>
-    <div><h3 class="font-bold text-white">Perusahaan</h3><ul class="mt-3 grid gap-2 text-[15px]"><li><a href="#jasa" class="hover:text-white">Jasa roll &amp; bending</a></li><li><a href="#tentang" class="hover:text-white">Tentang kami</a></li><li><a href="#faq" class="hover:text-white">FAQ</a></li><li><a href="#kontak" class="hover:text-white">Kontak</a></li></ul></div>
   </div>
-  <div class="border-t border-white/10"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap justify-between gap-3 text-sm"><span>Â© <span id="yr"></span> CV Cahaya Terang. Semua hak dilindungi.</span><a href="#top" class="hover:text-white">Kembali ke atas</a></div></div>
 </footer>
 
-<a id="waFloat" href="#kontak" class="fixed right-5 bottom-5 z-50 grid place-items-center w-14 h-14 rounded-full bg-[#1fa855] shadow-soft hover:scale-105 transition" aria-label="Chat WhatsApp">
-  <svg viewBox="0 0 24 24" class="w-7 h-7" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>
+<a data-wa href="https://wa.me/6281359745886" class="wa-float" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24" class="w-7 h-7" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>
 </a>
 
+<dialog id="lightbox" aria-label="Foto diperbesar">
+  <button type="button" data-close class="absolute top-3 right-3 grid place-items-center w-10 h-10 rounded-md bg-black/60 text-white" aria-label="Tutup">
+    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <img src="" alt="">
+  <p class="px-5 py-3 text-sm"></p>
+</dialog>
+
+<script src="data.js" defer></script>
+<script src="render.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 </html>
-

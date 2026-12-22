@@ -1,125 +1,208 @@
-{
-// ===== DATA KONTAK — ganti dengan data asli =====
-const KONTAK={
-  wa:"",        // contoh: "6281234567890" (awali 62, tanpa + dan tanpa 0)
-  email:"",     // contoh: "sales@cahayaterang.co.id"
-  jam:"Senin–Sabtu, 08.00–16.00 WIB"
-};
+// Rendering bersama untuk index.html, produk.html dan jasa.html.
+// Data (kontak, produk, jasa, FAQ) ada di data.js.
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const { esc, waLink, arrow, card } = RENDER; // dari render.js
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const P=[
- {k:"Besi & Baja",n:"Besi beton ulir",d:"Berbagai diameter untuk tulangan kolom, balok dan pelat lantai."},
- {k:"Besi & Baja",n:"Besi beton polos",d:"Ukuran lengkap untuk sengkang dan tulangan ringan."},
- {k:"Besi & Baja",n:"Besi CNP",d:"Profil C untuk rangka atap, gording dan kanopi."},
- {k:"Besi & Baja",n:"Besi UNP",d:"Kanal U untuk rangka struktur dan dudukan mesin."},
- {k:"Besi & Baja",n:"Besi H-beam",d:"Profil H untuk kolom dan balok baja bangunan."},
- {k:"Besi & Baja",n:"Besi siku",d:"Berbagai ukuran untuk rangka, rak dan bracing."},
- {k:"Pipa",n:"Pipa kotak (hollow)",d:"Untuk pagar, teralis, rangka plafon dan furnitur."},
- {k:"Pipa",n:"Pipa bulat",d:"Pipa hitam untuk konstruksi dan railing."},
- {k:"Pipa",n:"Pipa galvanis",d:"Lapisan seng tahan karat untuk instalasi luar ruang."},
- {k:"Plat",n:"Plat hitam",d:"Plat lembaran untuk fabrikasi, dudukan dan base plate."},
- {k:"Plat",n:"Plat bordes",d:"Permukaan bermotif anti selip untuk lantai dan tangga."},
- {k:"Plat",n:"Plat strip (flat bar)",d:"Batang pipih untuk pagar, klem dan penguat."},
- {k:"Plat",n:"Ornamen stainless steel",d:"Aksesoris stainless untuk pagar dan dekorasi."},
- {k:"Grating & Mesh",n:"Steel grating galvanis",d:"Penutup saluran, lantai kerja dan catwalk, lengkap dengan klem."},
- {k:"Grating & Mesh",n:"Wiremesh baja SNI",d:"Lembaran dan gulungan untuk lantai kerja dan jalan beton."},
- {k:"Grating & Mesh",n:"Expanded metal (jaring orba)",d:"Untuk pagar, pelindung mesin dan lantai kerja."},
- {k:"Atap & Lainnya",n:"Atap UPVC Dr. Shield",d:"Atap UPVC untuk rumah, gudang dan kanopi."},
- {k:"Atap & Lainnya",n:"Atap Kencana",d:"Pilihan atap untuk bangunan rumah dan usaha."},
- {k:"Atap & Lainnya",n:"Tiang PJU galvanis",d:"Tiang penerangan jalan umum, bisa custom tinggi dan lengan."},
- {k:"Atap & Lainnya",n:"Kawat las",d:"Elektroda las berbagai ukuran untuk bengkel dan proyek."}
-];
-const PRODUCT_IMAGES={
-  "Besi beton ulir":"beton-ulir.jpg",
-  "Besi beton polos":"beton-polos.jpg",
-  "Besi CNP":"cnp-125.jpg",
-  "Besi UNP":"unp-120.jpg",
-  "Besi H-beam":"h-beam.jpg",
-  "Besi siku":"besi-siku.jpg",
-  "Pipa kotak (hollow)":"hollow-30x30.jpg",
-  "Pipa bulat":"pipa-bulat.jpg",
-  "Pipa galvanis":"pipa-galvanis.jpg",
-  "Plat hitam":"plat-hitam.jpg",
-  "Plat bordes":"plat-bordes.jpg",
-  "Plat strip (flat bar)":"flat-bar.jpg",
-  "Ornamen stainless steel":"plat-stainless.jpg",
-  "Steel grating galvanis":"steel-grating.jpg",
-  "Wiremesh baja SNI":"wiremesh.jpg",
-  "Expanded metal (jaring orba)":"expanded-metal.jpg",
-  "Atap UPVC Dr. Shield":"atap-upvc.jpg",
-  "Atap Kencana":"atap-kencana.jpg",
-  "Tiang PJU galvanis":"tiang-pju.jpg",
-  "Kawat las":"kawat-las.jpg"
-};
-const imageFor=p=>`assets/products/${PRODUCT_IMAGES[p.n]||"hollow-30x30.jpg"}`;
+  // ---------- Foto memudar masuk setelah dimuat ----------
+  const markLoaded = img => img.classList.add("loaded");
+  document.addEventListener("load", e => { if (e.target.tagName === "IMG") markLoaded(e.target); }, true);
+  document.addEventListener("error", e => { if (e.target.tagName === "IMG") markLoaded(e.target); }, true);
+  const settleImages = root => $$("img.fade", root).forEach(img => { if (img.complete) markLoaded(img); });
 
-const S=[
- ["Roll plat besi","Plat dibentuk lengkung atau silinder untuk tangki, cerobong dan saluran.","M4 28Q28 -4 52 28"],
- ["Roll pipa besi","Pipa dan hollow dilengkungkan untuk kanopi, kubah dan rangka lengkung.","M4 28Q28 2 52 28"],
- ["Roll tiang PJU","Lengan tiang PJU dibentuk sesuai desain dan sudut yang diminta.","M12 30V12q0-8 10-8h26"],
- ["Bending tekuk","Plat ditekuk presisi menjadi siku, kanal atau bentuk khusus.","M8 4v24h40"]
-];
-const F=[
- ["Apakah bisa membeli dalam jumlah kecil?","Bisa. Kami melayani pembelian eceran per batang atau per lembar, sampai pesanan partai besar untuk proyek."],
- ["Bagaimana cara mengetahui harga terbaru?","Harga besi berubah mengikuti pasar. Kirim daftar kebutuhan lewat formulir atau WhatsApp, kami balas dengan harga dan stok terbaru."],
- ["Apakah melayani pengiriman?","Ya, material bisa diantar ke lokasi proyek di Jombang dan kota sekitar di Jawa Timur, atau diambil langsung di gudang."],
- ["Bisakah material dipotong atau dibentuk sesuai ukuran?","Bisa. Kami menyediakan jasa potong, roll dan bending untuk plat, pipa, holo, siku dan besi AS sesuai gambar kerja."],
- ["Apa yang perlu disiapkan untuk minta penawaran?","Cukup jenis material, ukuran atau ketebalan, dan jumlah. Foto gambar kerja juga bisa dikirim."]
-];
+  // ---------- Animasi muncul (bertahap) ----------
+  const io = "IntersectionObserver" in window && !reduceMotion ? new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+  }), { threshold: .12, rootMargin: "0px 0px -40px 0px" }) : null;
+  const observe = root => {
+    $$("[data-stagger]", root).forEach(group => [...group.children].forEach((el, i) => {
+      el.classList.add("reveal"); el.style.setProperty("--d", Math.min(i, 8) * 70 + "ms");
+    }));
+    $$(".reveal:not(.in)", root).forEach(el => io ? io.observe(el) : el.classList.add("in"));
+  };
 
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const waLink=t=>KONTAK.wa?`https://wa.me/${KONTAK.wa}?text=${encodeURIComponent(t)}`:"#kontak";
-const cats=["Semua",...new Set(P.map(p=>p.k))];
-let cur="Semua",all=false;
+  // ---------- Header mengecil saat scroll ----------
+  const onScroll = () => document.documentElement.classList.toggle("scrolled", scrollY > 24);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
-const tabs=document.getElementById("tabs"),grid=document.getElementById("grid"),more=document.getElementById("more");
-more.addEventListener("click",()=>{all=true;drawGrid();});
-const drawTabs=()=>{tabs.innerHTML=cats.map(c=>`<button type="button" role="tab" aria-selected="${c===cur}" data-c="${esc(c)}" class="flex-none h-11 px-5 rounded-full text-sm font-semibold transition ${c===cur?"g-red text-white shadow-soft":"bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-brand-300"}">${esc(c)}</button>`).join("");};
-const drawGrid=()=>{
-  const full=P.filter(p=>cur==="Semua"||p.k===cur);
-  const list=all?full:full.slice(0,9);
-  more.hidden=full.length<=9||all;
-  grid.innerHTML=list.map(p=>`<article class="group rounded-3xl bg-white ring-1 ring-slate-100 hover:ring-brand-200 hover:-translate-y-1 hover:shadow-soft transition overflow-hidden flex flex-col">
-    <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden"><img src="${imageFor(p)}" alt="${esc(p.n)} CV Cahaya Terang" loading="lazy" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"><span class="absolute top-3 left-3 rounded-full bg-white/90 text-slate-700 px-3 py-1 text-xs font-semibold">${esc(p.k)}</span></div>
-    <div class="p-5 flex flex-col flex-1"><h3 class="text-lg font-bold">${esc(p.n)}</h3>
-    <p class="mt-1 text-[15px] text-slate-600 flex-1">${esc(p.d)}</p>
-    <a href="${esc(waLink("Halo CV Cahaya Terang, saya ingin tanya stok dan harga "+p.n+"."))}" class="mt-5 inline-flex items-center gap-2 font-semibold text-brand-600 group-hover:text-brand-700">Tanya stok &amp; harga
-      <svg viewBox="0 0 24 24" class="w-4 h-4 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </article>`).join("");
-};
-tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;all=false;drawTabs();drawGrid();});
-drawTabs();drawGrid();
+  // ---------- Kontak di semua halaman ----------
+  $$("[data-wa]").forEach(a => { a.href = waLink(a.dataset.wa || "Halo CV Cahaya Terang, saya ingin bertanya tentang produk dan jasa besi."); a.target = "_blank"; a.rel = "noopener"; });
+  $$("[data-wa-text]").forEach(el => el.textContent = KONTAK.waTampil);
+  $$("[data-mail]").forEach(a => { a.href = "mailto:" + KONTAK.email; });
+  $$("[data-mail-text]").forEach(el => el.textContent = KONTAK.email);
+  $$("[data-jam]").forEach(el => el.textContent = KONTAK.jam);
+  $$("[data-tahun]").forEach(el => el.textContent = new Date().getFullYear());
+  $$("[data-jumlah-produk]").forEach(el => el.textContent = PRODUK.length);
+  $$("[data-jumlah-kategori]").forEach(el => el.textContent = KATEGORI.length);
 
-document.getElementById("svc").innerHTML=S.map(([n,d,path])=>`<div class="reveal rounded-3xl bg-slate-50 p-6 hover:bg-brand-50 transition">
-  <span class="grid place-items-center w-14 h-14 rounded-2xl bg-white shadow-sm"><svg viewBox="0 0 56 32" class="w-9 h-6" fill="none" stroke="#e60000" stroke-width="4" stroke-linecap="round"><path d="${path}"/></svg></span>
-  <h3 class="mt-4 font-bold text-lg">${esc(n)}</h3><p class="mt-1 text-[15px] text-slate-600">${esc(d)}</p></div>`).join("");
+  // ---------- Menu seluler ----------
+  const mb = $("#menuBtn"), mm = $("#mobileMenu");
+  if (mb && mm) {
+    mb.addEventListener("click", () => { const tutup = mm.classList.toggle("hidden"); mb.setAttribute("aria-expanded", String(!tutup)); });
+    mm.addEventListener("click", e => { if (e.target.closest("a")) { mm.classList.add("hidden"); mb.setAttribute("aria-expanded", "false"); } });
+  }
 
-document.getElementById("faqList").innerHTML=F.map(([q,a],i)=>`<details class="reveal group rounded-2xl bg-slate-50 open:bg-brand-50 transition" ${i===0?"open":""}>
-  <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 font-semibold min-h-[56px]">${esc(q)}<svg viewBox="0 0 24 24" class="chev w-5 h-5 flex-none transition" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-  <p class="px-5 pb-5 -mt-1 text-slate-600">${esc(a)}</p></details>`).join("");
+  // ---------- Kartu produk (HTML kartu dibuat oleh render.js) ----------
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-more]");
+    if (!b) return;
+    $$("[data-extra]", b.closest("article")).forEach(el => el.classList.remove("hidden"));
+    b.remove();
+  });
 
-const kat=document.getElementById("kat");
-kat.innerHTML=[...cats.slice(1),"Jasa roll / bending","Lainnya"].map(c=>`<option>${esc(c)}</option>`).join("");
-document.getElementById("waText").textContent=KONTAK.wa?("+"+KONTAK.wa):"Nomor belum diisi";
-document.getElementById("mailText").textContent=KONTAK.email||"Email belum diisi";
-document.getElementById("hoursText").textContent=KONTAK.jam;
-document.getElementById("yr").textContent=new Date().getFullYear();
-const wf=document.getElementById("waFloat");wf.href=waLink("Halo CV Cahaya Terang, saya ingin bertanya tentang produk besi.");
+  // Beranda: produk unggulan
+  const featured = $("#featured");
+  if (featured) {
+    // Kartu sudah ditulis statis saat build; render ulang hanya jika kosong
+    if (!featured.children.length) featured.innerHTML = PRODUK_UNGGULAN.map(n => PRODUK.find(p => p.n === n)).filter(Boolean).map(card).join("");
+    featured.setAttribute("data-stagger", "");
+  }
+  // Halaman kategori: grid statis, cukup diberi animasi
+  const catGrid = $("#grid-kategori");
+  if (catGrid) catGrid.setAttribute("data-stagger", "");
 
-const mb=document.getElementById("menuBtn"),mm=document.getElementById("mobileMenu");
-mb.addEventListener("click",()=>{const o=mm.classList.toggle("hidden");mb.setAttribute("aria-expanded",String(!o));});
-mm.addEventListener("click",e=>{if(e.target.closest("a")){mm.classList.add("hidden");mb.setAttribute("aria-expanded","false");}});
+  // Halaman produk: tab kategori + pencarian
+  const grid = $("#grid");
+  if (grid) {
+    const tabs = $("#tabs"), q = $("#q"), info = $("#info");
+    const params = new URLSearchParams(location.search);
+    let cur = KATEGORI.includes(params.get("kategori")) ? params.get("kategori") : "Semua";
+    if (params.get("q")) q.value = params.get("q"); // dari kolom cari di halaman 404
+    const norm = t => t.toLowerCase().replace(/×/g, "x").replace(/\s+/g, ""); // "40 × 40" = "40x40"
+    const drawTabs = () => {
+      tabs.innerHTML = ["Semua", ...KATEGORI].map(c => {
+        const n = c === "Semua" ? PRODUK.length : PRODUK.filter(p => p.k === c).length;
+        return `<button type="button" aria-pressed="${c === cur}" data-c="${esc(c)}" class="tab">${esc(c)}<span class="tab-count" aria-label="${n} produk">${n}</span></button>`;
+      }).join("");
+    };
+    const render = () => {
+      const s = norm(q.value);
+      const list = PRODUK.filter(p => (cur === "Semua" || p.k === cur) && (!s || norm([p.n, p.k, p.d, ...(p.ukuran || [])].join(" ")).includes(s)));
+      grid.innerHTML = list.length ? list.map(card).join("") :
+        `<div class="col-span-full rounded-[10px] bg-white p-10 text-center text-slate-600">Produk "${esc(q.value)}" belum ada di katalog. <a class="font-semibold text-brand-600 underline" href="${esc(waLink(`Halo CV Cahaya Terang, apakah tersedia ${q.value}?`))}" target="_blank" rel="noopener">Tanyakan lewat WhatsApp</a>, kemungkinan stoknya ada.</div>`;
+      info.textContent = `Menampilkan ${list.length} dari ${PRODUK.length} produk`;
+      [...grid.children].forEach((el, i) => { el.classList.add("reveal"); el.style.setProperty("--d", Math.min(i, 8) * 50 + "ms"); });
+      settleImages(grid); observe(grid);
+    };
+    let t;
+    const drawGrid = (animate = true) => {
+      if (!animate || reduceMotion) return render();
+      grid.classList.add("switching");
+      clearTimeout(t);
+      t = setTimeout(() => { render(); grid.classList.remove("switching"); }, 180);
+    };
+    tabs.addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b || b.dataset.c === cur) return;
+      cur = b.dataset.c; drawTabs(); drawGrid();
+      b.scrollIntoView && $(`[data-c="${CSS.escape(cur)}"]`, tabs).scrollIntoView({ inline: "center", block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+      const url = new URL(location.href);
+      cur === "Semua" ? url.searchParams.delete("kategori") : url.searchParams.set("kategori", cur);
+      history.replaceState(null, "", url);
+    });
+    let qt;
+    q.addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => drawGrid(false), 120); });
+    drawTabs(); drawGrid(false);
+  }
 
-document.getElementById("f").addEventListener("submit",e=>{
-  e.preventDefault();
-  const nm=document.getElementById("nm").value.trim(),out=document.getElementById("out");
-  if(!nm){out.textContent="Isi nama Anda terlebih dahulu.";document.getElementById("nm").focus();return;}
-  const kota=document.getElementById("kota").value.trim();
-  const msg=`Halo CV Cahaya Terang, saya ${nm}${kota?" dari "+kota:""}.\nKategori: ${kat.value}\nKebutuhan: ${document.getElementById("det").value||"-"}\nMohon info harga dan stok. Terima kasih.`;
-  if(!KONTAK.wa){out.textContent="Nomor WhatsApp toko belum diisi, jadi pesan belum bisa dibuka.";return;}
-  out.textContent="Membuka WhatsApp… pesan Anda sudah tertulis, tinggal tekan kirim.";
-  location.href=waLink(msg);
-});
+  // ---------- Jasa ----------
+  $$("[data-material]").forEach(el => {
+    el.innerHTML = MATERIAL_JASA.map(m => `<span class="mat">${esc(m)}</span>`).join("") + `<span class="mat mat-all">Semua jenis besi bisa</span>`;
+  });
+  const svc = $("#svc");
+  if (svc) {
+    svc.innerHTML = JASA.map(j => `<article class="svc-card group">
+      <div class="thumb"><img src="assets/jasa/${esc(j.img)}.webp" alt="${esc(j.n)}" loading="lazy" class="fade"></div>
+      <div class="px-2">
+        <h3 class="mt-4 font-bold text-lg">${esc(j.n)}</h3>
+        <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">${esc(j.d)}</p>
+        <a href="${esc(waLink(`Halo CV Cahaya Terang, saya ingin konsultasi jasa ${j.n.toLowerCase()}.`))}" target="_blank" rel="noopener" class="card-link mt-4">Konsultasi ${arrow}</a>
+      </div>
+    </article>`).join("");
+    svc.setAttribute("data-stagger", "");
+  }
 
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-}
+  const gal = $("#galeri-jasa");
+  if (gal) {
+    const lim = Number(gal.dataset.limit) || GALERI_JASA.length;
+    gal.innerHTML = GALERI_JASA.slice(0, lim).map(([f, c]) => `<figure class="gal-item">
+        <button type="button" data-lb="assets/jasa/${esc(f)}.webp" data-cap="${esc(c)}" aria-label="Perbesar foto: ${esc(c)}">
+          <img src="assets/jasa/${esc(f)}.webp" alt="${esc(c)}" loading="lazy" class="fade">
+        </button>
+        <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        <figcaption>${esc(c)}</figcaption>
+      </figure>`).join("");
+    gal.setAttribute("data-stagger", "");
+  }
+
+  // ---------- Lightbox ----------
+  // Bisa pindah foto dengan tombol ‹ ›, panah keyboard, atau geser jari.
+  const lb = $("#lightbox");
+  if (lb) {
+    const img = $("img", lb), cap = $("p", lb);
+    const chevron = d => `<svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+    lb.insertAdjacentHTML("beforeend", `
+      <button type="button" class="lb-nav lb-prev" data-step="-1" aria-label="Foto sebelumnya">${chevron("M15 6l-6 6 6 6")}</button>
+      <button type="button" class="lb-nav lb-next" data-step="1" aria-label="Foto berikutnya">${chevron("M9 6l6 6-6 6")}</button>`);
+    cap.insertAdjacentHTML("afterend", `<span class="lb-count" aria-live="polite"></span>`);
+    const count = $(".lb-count", lb);
+    let items = [], idx = 0;
+    const show = i => {
+      idx = (i + items.length) % items.length;
+      const b = items[idx];
+      img.classList.add("lb-fade");
+      const done = () => img.classList.remove("lb-fade");
+      img.onload = done; img.onerror = done;
+      img.src = b.dataset.lb; img.alt = b.dataset.cap; cap.textContent = b.dataset.cap;
+      count.textContent = items.length > 1 ? `${idx + 1} / ${items.length}` : "";
+      $$(".lb-nav", lb).forEach(n => n.hidden = items.length < 2);
+    };
+    document.addEventListener("click", e => {
+      const b = e.target.closest("[data-lb]"); if (!b) return;
+      items = $$("[data-lb]", b.closest("[id]") || document);
+      lb.showModal(); show(items.indexOf(b));
+    });
+    lb.addEventListener("click", e => {
+      const step = e.target.closest("[data-step]");
+      if (step) return show(idx + Number(step.dataset.step));
+      if (e.target === lb || e.target.closest("[data-close]")) lb.close();
+    });
+    lb.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight") { e.preventDefault(); show(idx + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); show(idx - 1); }
+    });
+    let x0 = null;
+    lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 45 && items.length > 1) show(idx + (dx < 0 ? 1 : -1));
+    });
+  }
+
+  // ---------- FAQ ----------
+  const faq = $("#faqList");
+  if (faq) faq.innerHTML = FAQ.map(([q, a], i) => `<details class="faq" ${i === 0 ? "open" : ""}>
+      <summary>${esc(q)}<span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+      <p>${esc(a)}</p></details>`).join("");
+
+  // ---------- Formulir penawaran ----------
+  const form = $("#f");
+  if (form) {
+    const kat = $("#kat");
+    kat.innerHTML = [...KATEGORI, "Jasa roll / bending", "Lainnya"].map(c => `<option>${esc(c)}</option>`).join("");
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const nm = $("#nm").value.trim(), out = $("#out");
+      if (!nm) { out.textContent = "Isi nama Anda terlebih dahulu."; $("#nm").focus(); return; }
+      const kota = $("#kota").value.trim();
+      const msg = `Halo CV Cahaya Terang, saya ${nm}${kota ? " dari " + kota : ""}.\nKategori: ${kat.value}\nKebutuhan: ${$("#det").value.trim() || "-"}\nMohon info harga dan stok. Terima kasih.`;
+      out.textContent = "Membuka WhatsApp… pesan Anda sudah tertulis, tinggal tekan kirim.";
+      window.open(waLink(msg), "_blank", "noopener");
+    });
+  }
+
+  settleImages(document);
+  observe(document);
+})();
